@@ -3,7 +3,7 @@ layout: talks
 permalink: /talks/
 title: Talks
 description: Selected talks and presentations.
-nav: true
+nav: false
 nav_order: 4
 
 talks:
