@@ -2,24 +2,24 @@
 layout: teaching
 permalink: /teaching/
 title: Teaching
-description: Teaching roles and course support at University of Chicago.
+description: Teaching roles at the University of Michigan.
 nav: true
 nav_order: 2
 
 courses:
-  - course: Systems Programming II
+  - course: DATASCI101 Introduction to Data Science
     level: Undergraduate
-    institution: University of Chicago
-    role: Teaching Assistant
+    institution: University of Michigan
+    role: Graduate Student Instructor
     year: 2026
-    description: Lead TA for the bomblab project. Held office hours and helped students debug and reverse-engineer a compiled binary using assembly instructions and gdb. Also worked on homework and exam problem creation and grading.
+    description: Created statistics/data science lab materials for weekly Friday labs, held office hours and helped students debug their project code. Proctored exams and supported students through an online helpdesk.
 
-  - course: Systems Programming II
+  - course: STATS250 Statistics and Data Analysis
     level: Undergraduate
     institution: University of Chicago
-    role: Teaching Assistant
-    year: 2025
-    description: Lead TA for the malloc project.  Held office hours and helped students debug and design a custom malloc library in C. Also worked on homework and exam problem creation and grading.
+    role: Grade Student Instructor
+    year: 2027
+    description:
 ---
 
 <!-- Optional intro text below -->
