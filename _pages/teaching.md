@@ -12,14 +12,14 @@ courses:
     institution: University of Michigan
     role: Graduate Student Instructor
     year: 2026
-    description: Created statistics/data science lab materials for weekly Friday labs, held office hours and helped students debug their project code. Proctored exams and supported students through an online helpdesk.
+    description: Created lab materials and held weekly Friday labs. Held office hours and helped students debug their project code. Proctored exams and supported students through an online helpdesk.
 
   - course: STATS250 Statistics and Data Analysis
     level: Undergraduate
     institution: University of Michigan
-    role: Grade Student Instructor
+    role: Graduate Student Instructor
     year: 2027
-    description:
+    description: Hold 3 labs weekly.
 ---
 
 <!-- Optional intro text below -->
