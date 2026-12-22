@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2022-09-15 16:11:00-0400
+date: 2026-11-16 17:05:00-0800
 inline: true
 ---
 
-Joined the Advanced Network Architectures Lab at UPC Barcelona as a Researcher.
+Test

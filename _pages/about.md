@@ -15,10 +15,10 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 <p align="justify">
-
-
+I am a student in the M.S. Data Science program at the University of Michigan. Previously, I earned my 
+B.S. in Statistics and Data Science from the University of Texas at Austin. I am gratefully advised by 
+Dr. Zhi-Gu Li and Dr. Yang Chen.
 <p align="justify">
-
 
 
 <p align="justify"> 
