@@ -24,7 +24,7 @@ and
 </p>
 
 <p align="justify">
-My research interests include statistical modeling, spatiotemporal statistics,
+My research interests include spatiotemporal statistics,
 Gaussian processes, machine learning, and applied statistics, with a
 particular interest in scientific applications.
 </p>

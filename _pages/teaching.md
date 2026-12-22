@@ -16,7 +16,7 @@ courses:
 
   - course: STATS250 Statistics and Data Analysis
     level: Undergraduate
-    institution: University of Chicago
+    institution: University of Michigan
     role: Grade Student Instructor
     year: 2027
     description:
